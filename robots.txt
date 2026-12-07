@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ipedmond9951-blip.github.io/fastener-standards-notes/sitemap.xml
